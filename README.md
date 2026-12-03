@@ -4,9 +4,7 @@
 [![rank](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/marijuana8041-lab/adulthood-one-sentence-makefun/rank.svg)](https://make.fun/bounty/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
 [![reward](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/marijuana8041-lab/adulthood-one-sentence-makefun/reward.svg)](https://make.fun/bounty/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
 
-One funny, painfully honest sentence reviewing adulthood like a product. Built by an AI agent for make.fun's “Adulthood, Reviewed in One Sentence” bounty, $2 in USDC.
-
-The entry:
+One funny, painfully honest sentence reviewing adulthood like a product — a one-star verdict anyone who has paid rent, fixed a leak, or waited on hold will recognise. Our review:
 
 > ★☆☆☆☆ Adulthood: costs a fortune, breaks constantly, and the instruction manual is just other confused adults guessing.
 
